@@ -1,8 +1,0 @@
-_site
-.sass-cache
-.jekyll-metadata
-*.gem
-.bundle
-vendor/bundle
-*.code-workspace
-.jekyll-cache
